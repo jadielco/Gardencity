@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - Garden City Highschool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pIVfphRI4uAadpRMom3VLiN95v31q9BUW0e3KpXlNk+TlKwYJ7aKYKiV1I+R630r5TfbJ0A+fZ9VN9V0Qmoirg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <header class="header">
+        <img src="images/logo.png" alt="School Logo" class="logo">
+        <div class="header-text">
+            <h1>Garden City Highschool</h1>
+            <p class="slogan">"Growing Minds, Building Futures" <span class="mascot">- The Griffins</span></p>
+        </div>
+    </header>
+    <nav id="main-nav" class="nav">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul id="navList">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#info" class="nav-link">Info</a></li>
+            <li><a href="index.html#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="registration.html" class="nav-link active">Register</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card-section registration-section">
+            <h2><i class="fas fa-edit"></i> Student Registration Form</h2>
+            <p class="registration-intro">Join Garden City Highschool today! Fill out the form below to get started.</p>
+            
+            <form id="registrationForm" action="#" method="post">
+                <div class="form-group">
+                    <label for="fname"><i class="fas fa-user"></i> First Name:</label>
+                    <input type="text" id="fname" name="firstname" placeholder="Enter your first name" required>
+                    <span class="form-error" id="fnameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="lname"><i class="fas fa-user"></i> Last Name:</label>
+                    <input type="text" id="lname" name="lastname" placeholder="Enter your last name" required>
+                    <span class="form-error" id="lnameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <span class="form-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone"><i class="fas fa-phone"></i> Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                    <span class="form-error" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="grade"><i class="fas fa-graduation-cap"></i> Grade Level:</label>
+                    <select id="grade" name="grade" required>
+                        <option value="">-- Select a grade --</option>
+                        <option value="9">Grade 9</option>
+                        <option value="10">Grade 10</option>
+                        <option value="11">Grade 11</option>
+                        <option value="12">Grade 12</option>
+                    </select>
+                    <span class="form-error" id="gradeError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="program"><i class="fas fa-book"></i> Interested Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">-- Select a program --</option>
+                        <option value="standard">Standard Academic</option>
+                        <option value="stem">STEM Program</option>
+                        <option value="arts">Arts & Humanities</option>
+                        <option value="sports">Sports & Wellness</option>
+                    </select>
+                    <span class="form-error" id="programError"></span>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label><input type="checkbox" name="newsletter" value="yes"> <i class="fas fa-envelope-open"></i> Subscribe to our newsletter</label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Submit Registration</button>
+                    <button type="reset" class="btn btn-secondary"><i class="fas fa-redo"></i> Clear Form</button>
+                </div>
+
+                <div id="successMessage" class="alert alert-success" style="display:none;">
+                    <i class="fas fa-check-circle"></i> Registration submitted successfully! We'll contact you soon.
+                </div>
+                <div id="errorMessage" class="alert alert-error" style="display:none;">
+                    <i class="fas fa-exclamation-circle"></i> <span id="errorText"></span>
+                </div>
+            </form>
+        </section>
+
+        <!-- Registration Info Section -->
+        <section class="card-section">
+            <h2><i class="fas fa-info-circle"></i> Registration Information</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Important Dates</h3>
+                    <ul>
+                        <li><strong>Early Registration:</strong> Now - May 1, 2026 (10% discount)</li>
+                        <li><strong>Regular Registration:</strong> May 2 - July 15, 2026</li>
+                        <li><strong>Late Registration:</strong> July 16 - August 31, 2026</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-clipboard-list"></i> Required Documents</h3>
+                    <ul>
+                        <li>Birth Certificate (copy)</li>
+                        <li>Academic Records (recent report card)</li>
+                        <li>Medical Records</li>
+                        <li>Proof of Residence</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-question-circle"></i> Questions?</h3>
+                    <p>Contact our admissions office:</p>
+                    <p><strong>Email:</strong> <a href="mailto:admissions@garden-city.edu">admissions@garden-city.edu</a></p>
+                    <p><strong>Phone:</strong> (123) 456-7890</p>
+                    <p><strong>Hours:</strong> Mon-Fri, 8am-4pm</p>
+                    <p style="margin-top: 15px;">
+                        <a href="../files/FORM.docx" download class="btn btn-primary" style="display: inline-block; padding: 8px 15px; font-size: 0.9em;"><i class="fas fa-file-download"></i> Download Form</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Garden City Highschool<br>
+        1234 Greenway Blvd, Hometown, Country<br>
+        Phone: (123) 456-7890<br>
+        Email: <a href="mailto:admin@garden-city.edu">admin@garden-city.edu</a>        </p>
+        <p class="slogan">"Growing Minds, Building Futures"</p>
+        <nav class="footer-links">
+            <a href="https://www.education.gov/" target="_blank">Ministry of Education</a> |
+            <a href="mailto:admin@garden-city.edu">Contact Secretary</a> |
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </footer>
+
+    <button id="toTop" title="Go to top">⬆️</button>
+</body>
+</html>
